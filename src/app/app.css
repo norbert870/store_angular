@@ -1,0 +1,12 @@
+h1 {
+  text-align: center;
+  color: #3f51b5;
+}
+
+.main {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
